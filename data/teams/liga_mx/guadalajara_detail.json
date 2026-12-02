@@ -2,32 +2,32 @@
   "name": "Guadalajara",
   "last_match": {
     "vs": "Pachuca",
-    "date": "2026-11-26",
-    "time": "19:00",
-    "home": false,
-    "score": "2 - 1",
-    "result": "L"
+    "date": "2026-11-29",
+    "time": "19:07",
+    "home": true,
+    "score": "4 - 1",
+    "result": "W"
   },
   "record": {
     "total": {
-      "games_played": 534,
-      "wins": 191,
+      "games_played": 535,
+      "wins": 192,
       "draws": 164,
       "losses": 179,
-      "goals_for": 650,
-      "goals_against": 624,
-      "goal_difference": 26,
-      "win_rate": 35.77
+      "goals_for": 654,
+      "goals_against": 625,
+      "goal_difference": 29,
+      "win_rate": 35.89
     },
     "home": {
-      "games_played": 267,
-      "wins": 109,
+      "games_played": 268,
+      "wins": 110,
       "draws": 77,
       "losses": 81,
-      "goals_for": 346,
-      "goals_against": 290,
-      "goal_difference": 56,
-      "win_rate": 40.82
+      "goals_for": 350,
+      "goals_against": 291,
+      "goal_difference": 59,
+      "win_rate": 41.04
     },
     "away": {
       "games_played": 267,
@@ -42,10 +42,10 @@
   },
   "form": [
     "W",
-    "W",
     "D",
     "W",
-    "L"
+    "L",
+    "W"
   ],
   "match_history": [
     {
@@ -281,20 +281,26 @@
       "goals_for": 1,
       "goals_against": 2,
       "result": "L"
+    },
+    {
+      "date": "2026-11-29",
+      "goals_for": 4,
+      "goals_against": 1,
+      "result": "W"
     }
   ],
   "last_match_betting": {
     "prob_home": NaN,
     "prob_draw": NaN,
     "prob_away": NaN,
-    "max_home": 3.3,
-    "max_draw": 3.25,
-    "max_away": 2.4,
-    "avg_home": 3.0,
-    "avg_draw": 3.1,
-    "avg_away": 2.3,
-    "bfe_home": 3.4,
-    "bfe_draw": 3.3,
-    "bfe_away": 2.42
+    "max_home": 1.58,
+    "max_draw": 4.2,
+    "max_away": 6.25,
+    "avg_home": 1.54,
+    "avg_draw": 3.95,
+    "avg_away": 5.33,
+    "bfe_home": 1.63,
+    "bfe_draw": 4.3,
+    "bfe_away": 6.0
   }
 }

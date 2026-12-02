@@ -2,32 +2,32 @@
   "name": "Atlas",
   "last_match": {
     "vs": "Toluca",
-    "date": "2026-11-25",
+    "date": "2026-11-28",
     "time": "19:00",
-    "home": false,
-    "score": "2 - 0",
-    "result": "L"
+    "home": true,
+    "score": "2 - 2",
+    "result": "T"
   },
   "record": {
     "total": {
-      "games_played": 520,
+      "games_played": 521,
       "wins": 159,
-      "draws": 147,
+      "draws": 148,
       "losses": 214,
-      "goals_for": 584,
-      "goals_against": 715,
+      "goals_for": 586,
+      "goals_against": 717,
       "goal_difference": -131,
-      "win_rate": 30.58
+      "win_rate": 30.52
     },
     "home": {
-      "games_played": 259,
+      "games_played": 260,
       "wins": 87,
-      "draws": 75,
+      "draws": 76,
       "losses": 97,
-      "goals_for": 296,
-      "goals_against": 321,
+      "goals_for": 298,
+      "goals_against": 323,
       "goal_difference": -25,
-      "win_rate": 33.59
+      "win_rate": 33.46
     },
     "away": {
       "games_played": 261,
@@ -42,10 +42,10 @@
   },
   "form": [
     "W",
-    "W",
     "L",
     "D",
-    "L"
+    "L",
+    "D"
   ],
   "match_history": [
     {
@@ -269,20 +269,26 @@
       "goals_for": 0,
       "goals_against": 2,
       "result": "L"
+    },
+    {
+      "date": "2026-11-28",
+      "goals_for": 2,
+      "goals_against": 2,
+      "result": "T"
     }
   ],
   "last_match_betting": {
     "prob_home": NaN,
     "prob_draw": NaN,
     "prob_away": NaN,
-    "max_home": 1.42,
-    "max_draw": 5.0,
-    "max_away": 7.0,
-    "avg_home": 1.38,
-    "avg_draw": 4.8,
-    "avg_away": 6.39,
-    "bfe_home": 1.44,
-    "bfe_draw": 5.4,
-    "bfe_away": 7.6
+    "max_home": 3.1,
+    "max_draw": 4.0,
+    "max_away": 2.22,
+    "avg_home": 2.86,
+    "avg_draw": 3.69,
+    "avg_away": 2.12,
+    "bfe_home": 3.05,
+    "bfe_draw": 4.3,
+    "bfe_away": 2.24
   }
 }

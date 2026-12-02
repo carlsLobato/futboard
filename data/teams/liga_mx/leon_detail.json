@@ -2,22 +2,22 @@
   "name": "León",
   "last_match": {
     "vs": "Cruz Azul",
-    "date": "2026-11-26",
-    "time": "21:10",
-    "home": true,
-    "score": "0 - 4",
-    "result": "L"
+    "date": "2026-11-29",
+    "time": "21:00",
+    "home": false,
+    "score": "2 - 2",
+    "result": "T"
   },
   "record": {
     "total": {
-      "games_played": 545,
+      "games_played": 546,
       "wins": 228,
-      "draws": 127,
+      "draws": 128,
       "losses": 190,
-      "goals_for": 808,
-      "goals_against": 725,
+      "goals_for": 810,
+      "goals_against": 727,
       "goal_difference": 83,
-      "win_rate": 41.83
+      "win_rate": 41.76
     },
     "home": {
       "games_played": 273,
@@ -30,22 +30,22 @@
       "win_rate": 50.55
     },
     "away": {
-      "games_played": 272,
+      "games_played": 273,
       "wins": 90,
-      "draws": 64,
+      "draws": 65,
       "losses": 118,
-      "goals_for": 335,
-      "goals_against": 404,
+      "goals_for": 337,
+      "goals_against": 406,
       "goal_difference": -69,
-      "win_rate": 33.09
+      "win_rate": 32.97
     }
   },
   "form": [
-    "D",
     "L",
     "D",
     "W",
-    "L"
+    "L",
+    "D"
   ],
   "match_history": [
     {
@@ -257,20 +257,26 @@
       "goals_for": 0,
       "goals_against": 4,
       "result": "L"
+    },
+    {
+      "date": "2026-11-29",
+      "goals_for": 2,
+      "goals_against": 2,
+      "result": "T"
     }
   ],
   "last_match_betting": {
     "prob_home": NaN,
     "prob_draw": NaN,
     "prob_away": NaN,
-    "max_home": 3.4,
-    "max_draw": 3.5,
-    "max_away": 2.15,
-    "avg_home": 3.22,
-    "avg_draw": 3.37,
-    "avg_away": 2.07,
-    "bfe_home": 3.5,
-    "bfe_draw": 3.7,
-    "bfe_away": 2.2
+    "max_home": 1.84,
+    "max_draw": 3.75,
+    "max_away": 4.33,
+    "avg_home": 1.78,
+    "avg_draw": 3.61,
+    "avg_away": 3.99,
+    "bfe_home": 1.87,
+    "bfe_draw": 4.1,
+    "bfe_away": 4.4
   }
 }

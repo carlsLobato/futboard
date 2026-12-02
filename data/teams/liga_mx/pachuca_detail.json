@@ -2,22 +2,22 @@
   "name": "Pachuca",
   "last_match": {
     "vs": "Guadalajara Chivas",
-    "date": "2026-11-26",
-    "time": "19:00",
-    "home": true,
-    "score": "2 - 1",
-    "result": "W"
+    "date": "2026-11-29",
+    "time": "19:07",
+    "home": false,
+    "score": "4 - 1",
+    "result": "L"
   },
   "record": {
     "total": {
-      "games_played": 543,
+      "games_played": 544,
       "wins": 221,
       "draws": 144,
-      "losses": 178,
-      "goals_for": 795,
-      "goals_against": 682,
-      "goal_difference": 113,
-      "win_rate": 40.7
+      "losses": 179,
+      "goals_for": 796,
+      "goals_against": 686,
+      "goal_difference": 110,
+      "win_rate": 40.62
     },
     "home": {
       "games_played": 273,
@@ -30,14 +30,14 @@
       "win_rate": 49.82
     },
     "away": {
-      "games_played": 270,
+      "games_played": 271,
       "wins": 85,
       "draws": 71,
-      "losses": 114,
-      "goals_for": 351,
-      "goals_against": 395,
-      "goal_difference": -44,
-      "win_rate": 31.48
+      "losses": 115,
+      "goals_for": 352,
+      "goals_against": 399,
+      "goal_difference": -47,
+      "win_rate": 31.37
     }
   },
   "form": [
@@ -45,7 +45,7 @@
     "W",
     "W",
     "W",
-    "W"
+    "L"
   ],
   "match_history": [
     {
@@ -281,20 +281,26 @@
       "goals_for": 2,
       "goals_against": 1,
       "result": "W"
+    },
+    {
+      "date": "2026-11-29",
+      "goals_for": 1,
+      "goals_against": 4,
+      "result": "L"
     }
   ],
   "last_match_betting": {
     "prob_home": NaN,
     "prob_draw": NaN,
     "prob_away": NaN,
-    "max_home": 3.3,
-    "max_draw": 3.25,
-    "max_away": 2.4,
-    "avg_home": 3.0,
-    "avg_draw": 3.1,
-    "avg_away": 2.3,
-    "bfe_home": 3.4,
-    "bfe_draw": 3.3,
-    "bfe_away": 2.42
+    "max_home": 1.58,
+    "max_draw": 4.2,
+    "max_away": 6.25,
+    "avg_home": 1.54,
+    "avg_draw": 3.95,
+    "avg_away": 5.33,
+    "bfe_home": 1.63,
+    "bfe_draw": 4.3,
+    "bfe_away": 6.0
   }
 }

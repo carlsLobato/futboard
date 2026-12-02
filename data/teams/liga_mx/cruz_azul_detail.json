@@ -2,32 +2,32 @@
   "name": "Cruz Azul",
   "last_match": {
     "vs": "Club Leon",
-    "date": "2026-11-26",
-    "time": "21:10",
-    "home": false,
-    "score": "0 - 4",
-    "result": "W"
+    "date": "2026-11-29",
+    "time": "21:00",
+    "home": true,
+    "score": "2 - 2",
+    "result": "T"
   },
   "record": {
     "total": {
-      "games_played": 552,
+      "games_played": 553,
       "wins": 248,
-      "draws": 155,
+      "draws": 156,
       "losses": 149,
-      "goals_for": 795,
-      "goals_against": 623,
+      "goals_for": 797,
+      "goals_against": 625,
       "goal_difference": 172,
-      "win_rate": 44.93
+      "win_rate": 44.85
     },
     "home": {
-      "games_played": 277,
+      "games_played": 278,
       "wins": 146,
-      "draws": 66,
+      "draws": 67,
       "losses": 65,
-      "goals_for": 434,
-      "goals_against": 277,
+      "goals_for": 436,
+      "goals_against": 279,
       "goal_difference": 157,
-      "win_rate": 52.71
+      "win_rate": 52.52
     },
     "away": {
       "games_played": 275,
@@ -43,9 +43,9 @@
   "form": [
     "W",
     "W",
-    "W",
     "L",
-    "W"
+    "W",
+    "D"
   ],
   "match_history": [
     {
@@ -305,20 +305,26 @@
       "goals_for": 4,
       "goals_against": 0,
       "result": "W"
+    },
+    {
+      "date": "2026-11-29",
+      "goals_for": 2,
+      "goals_against": 2,
+      "result": "T"
     }
   ],
   "last_match_betting": {
     "prob_home": NaN,
     "prob_draw": NaN,
     "prob_away": NaN,
-    "max_home": 3.4,
-    "max_draw": 3.5,
-    "max_away": 2.15,
-    "avg_home": 3.22,
-    "avg_draw": 3.37,
-    "avg_away": 2.07,
-    "bfe_home": 3.5,
-    "bfe_draw": 3.7,
-    "bfe_away": 2.2
+    "max_home": 1.84,
+    "max_draw": 3.75,
+    "max_away": 4.33,
+    "avg_home": 1.78,
+    "avg_draw": 3.61,
+    "avg_away": 3.99,
+    "bfe_home": 1.87,
+    "bfe_draw": 4.1,
+    "bfe_away": 4.4
   }
 }

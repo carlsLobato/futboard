@@ -2,32 +2,32 @@
   "name": "América",
   "last_match": {
     "vs": "Monterrey",
-    "date": "2026-11-25",
+    "date": "2026-11-28",
     "time": "21:10",
-    "home": false,
-    "score": "0 - 0",
-    "result": "T"
+    "home": true,
+    "score": "0 - 2",
+    "result": "L"
   },
   "record": {
     "total": {
-      "games_played": 599,
+      "games_played": 600,
       "wins": 299,
       "draws": 163,
-      "losses": 137,
+      "losses": 138,
       "goals_for": 985,
-      "goals_against": 636,
-      "goal_difference": 349,
-      "win_rate": 49.92
+      "goals_against": 638,
+      "goal_difference": 347,
+      "win_rate": 49.83
     },
     "home": {
-      "games_played": 298,
+      "games_played": 299,
       "wins": 172,
       "draws": 67,
-      "losses": 59,
+      "losses": 60,
       "goals_for": 527,
-      "goals_against": 282,
-      "goal_difference": 245,
-      "win_rate": 57.72
+      "goals_against": 284,
+      "goal_difference": 243,
+      "win_rate": 57.53
     },
     "away": {
       "games_played": 301,
@@ -43,9 +43,9 @@
   "form": [
     "D",
     "D",
-    "D",
     "L",
-    "D"
+    "D",
+    "L"
   ],
   "match_history": [
     {
@@ -269,20 +269,26 @@
       "goals_for": 0,
       "goals_against": 0,
       "result": "T"
+    },
+    {
+      "date": "2026-11-28",
+      "goals_for": 0,
+      "goals_against": 2,
+      "result": "L"
     }
   ],
   "last_match_betting": {
     "prob_home": NaN,
     "prob_draw": NaN,
     "prob_away": NaN,
-    "max_home": 2.46,
-    "max_draw": 3.55,
-    "max_away": 3.5,
-    "avg_home": 2.08,
-    "avg_draw": 3.32,
-    "avg_away": 3.25,
-    "bfe_home": 2.12,
-    "bfe_draw": 3.65,
-    "bfe_away": 3.75
+    "max_home": 1.98,
+    "max_draw": 3.6,
+    "max_away": 4.2,
+    "avg_home": 1.91,
+    "avg_draw": 3.41,
+    "avg_away": 3.68,
+    "bfe_home": 1.98,
+    "bfe_draw": 3.8,
+    "bfe_away": 4.2
   }
 }
