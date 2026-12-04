@@ -1,33 +1,33 @@
 {
   "name": "Monterrey",
   "last_match": {
-    "vs": "Club America",
-    "date": "2026-11-28",
-    "time": "21:10",
-    "home": false,
-    "score": "0 - 2",
-    "result": "W"
+    "vs": "Guadalajara Chivas",
+    "date": "2026-12-03",
+    "time": "21:00",
+    "home": true,
+    "score": "0 - 0",
+    "result": "T"
   },
   "record": {
     "total": {
-      "games_played": 564,
+      "games_played": 565,
       "wins": 252,
-      "draws": 144,
+      "draws": 145,
       "losses": 168,
       "goals_for": 872,
       "goals_against": 673,
       "goal_difference": 199,
-      "win_rate": 44.68
+      "win_rate": 44.6
     },
     "home": {
-      "games_played": 283,
+      "games_played": 284,
       "wins": 154,
-      "draws": 79,
+      "draws": 80,
       "losses": 50,
       "goals_for": 501,
       "goals_against": 283,
       "goal_difference": 218,
-      "win_rate": 54.42
+      "win_rate": 54.23
     },
     "away": {
       "games_played": 281,
@@ -41,19 +41,13 @@
     }
   },
   "form": [
-    "L",
     "W",
     "W",
     "D",
-    "W"
+    "W",
+    "D"
   ],
   "match_history": [
-    {
-      "date": "2025-12-03",
-      "goals_for": 1,
-      "goals_against": 0,
-      "result": "W"
-    },
     {
       "date": "2025-12-06",
       "goals_for": 2,
@@ -275,20 +269,26 @@
       "goals_for": 2,
       "goals_against": 0,
       "result": "W"
+    },
+    {
+      "date": "2026-12-03",
+      "goals_for": 0,
+      "goals_against": 0,
+      "result": "T"
     }
   ],
   "last_match_betting": {
     "prob_home": NaN,
     "prob_draw": NaN,
     "prob_away": NaN,
-    "max_home": 1.98,
-    "max_draw": 3.6,
-    "max_away": 4.2,
-    "avg_home": 1.91,
-    "avg_draw": 3.41,
-    "avg_away": 3.68,
-    "bfe_home": 1.98,
-    "bfe_draw": 3.8,
-    "bfe_away": 4.2
+    "max_home": 3.1,
+    "max_draw": 3.3,
+    "max_away": 2.5,
+    "avg_home": 2.9,
+    "avg_draw": 3.17,
+    "avg_away": 2.31,
+    "bfe_home": 3.2,
+    "bfe_draw": 3.55,
+    "bfe_away": 2.42
   }
 }

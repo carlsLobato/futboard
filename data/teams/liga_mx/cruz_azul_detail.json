@@ -1,23 +1,23 @@
 {
   "name": "Cruz Azul",
   "last_match": {
-    "vs": "Club Leon",
-    "date": "2026-11-29",
-    "time": "21:00",
-    "home": true,
-    "score": "2 - 2",
-    "result": "T"
+    "vs": "Toluca",
+    "date": "2026-12-02",
+    "time": "20:00",
+    "home": false,
+    "score": "2 - 1",
+    "result": "L"
   },
   "record": {
     "total": {
-      "games_played": 553,
+      "games_played": 554,
       "wins": 248,
       "draws": 156,
-      "losses": 149,
-      "goals_for": 797,
-      "goals_against": 625,
-      "goal_difference": 172,
-      "win_rate": 44.85
+      "losses": 150,
+      "goals_for": 798,
+      "goals_against": 627,
+      "goal_difference": 171,
+      "win_rate": 44.77
     },
     "home": {
       "games_played": 278,
@@ -30,30 +30,24 @@
       "win_rate": 52.52
     },
     "away": {
-      "games_played": 275,
+      "games_played": 276,
       "wins": 102,
       "draws": 89,
-      "losses": 84,
-      "goals_for": 361,
-      "goals_against": 346,
-      "goal_difference": 15,
-      "win_rate": 37.09
+      "losses": 85,
+      "goals_for": 362,
+      "goals_against": 348,
+      "goal_difference": 14,
+      "win_rate": 36.96
     }
   },
   "form": [
     "W",
-    "W",
     "L",
     "W",
-    "D"
+    "D",
+    "L"
   ],
   "match_history": [
-    {
-      "date": "2025-12-03",
-      "goals_for": 1,
-      "goals_against": 1,
-      "result": "T"
-    },
     {
       "date": "2025-12-06",
       "goals_for": 1,
@@ -311,20 +305,26 @@
       "goals_for": 2,
       "goals_against": 2,
       "result": "T"
+    },
+    {
+      "date": "2026-12-02",
+      "goals_for": 1,
+      "goals_against": 2,
+      "result": "L"
     }
   ],
   "last_match_betting": {
     "prob_home": NaN,
     "prob_draw": NaN,
     "prob_away": NaN,
-    "max_home": 1.84,
-    "max_draw": 3.75,
-    "max_away": 4.33,
-    "avg_home": 1.78,
-    "avg_draw": 3.61,
-    "avg_away": 3.99,
-    "bfe_home": 1.87,
-    "bfe_draw": 4.1,
-    "bfe_away": 4.4
+    "max_home": 2.2,
+    "max_draw": 3.6,
+    "max_away": 3.2,
+    "avg_home": 2.1,
+    "avg_draw": 3.5,
+    "avg_away": 3.0,
+    "bfe_home": 2.2,
+    "bfe_draw": 3.9,
+    "bfe_away": 3.35
   }
 }
