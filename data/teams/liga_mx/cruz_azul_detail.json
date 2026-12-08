@@ -2,32 +2,32 @@
   "name": "Cruz Azul",
   "last_match": {
     "vs": "Toluca",
-    "date": "2026-12-02",
-    "time": "20:00",
-    "home": false,
-    "score": "2 - 1",
-    "result": "L"
+    "date": "2026-12-05",
+    "time": "21:00",
+    "home": true,
+    "score": "2 - 0",
+    "result": "W"
   },
   "record": {
     "total": {
-      "games_played": 554,
-      "wins": 248,
+      "games_played": 555,
+      "wins": 249,
       "draws": 156,
       "losses": 150,
-      "goals_for": 798,
+      "goals_for": 800,
       "goals_against": 627,
-      "goal_difference": 171,
-      "win_rate": 44.77
+      "goal_difference": 173,
+      "win_rate": 44.86
     },
     "home": {
-      "games_played": 278,
-      "wins": 146,
+      "games_played": 279,
+      "wins": 147,
       "draws": 67,
       "losses": 65,
-      "goals_for": 436,
+      "goals_for": 438,
       "goals_against": 279,
-      "goal_difference": 157,
-      "win_rate": 52.52
+      "goal_difference": 159,
+      "win_rate": 52.69
     },
     "away": {
       "games_played": 276,
@@ -41,11 +41,11 @@
     }
   },
   "form": [
-    "W",
     "L",
     "W",
     "D",
-    "L"
+    "L",
+    "W"
   ],
   "match_history": [
     {
@@ -305,20 +305,26 @@
       "goals_for": 1,
       "goals_against": 2,
       "result": "L"
+    },
+    {
+      "date": "2026-12-05",
+      "goals_for": 2,
+      "goals_against": 0,
+      "result": "W"
     }
   ],
   "last_match_betting": {
     "prob_home": NaN,
     "prob_draw": NaN,
     "prob_away": NaN,
-    "max_home": 2.2,
-    "max_draw": 3.6,
-    "max_away": 3.2,
-    "avg_home": 2.1,
-    "avg_draw": 3.5,
-    "avg_away": 3.0,
-    "bfe_home": 2.2,
-    "bfe_draw": 3.9,
-    "bfe_away": 3.35
+    "max_home": 1.78,
+    "max_draw": 4.0,
+    "max_away": 4.35,
+    "avg_home": 1.72,
+    "avg_draw": 3.83,
+    "avg_away": 4.01,
+    "bfe_home": 1.84,
+    "bfe_draw": 4.3,
+    "bfe_away": 4.3
   }
 }
