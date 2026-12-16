@@ -2,22 +2,22 @@
   "name": "Cruz Azul",
   "last_match": {
     "vs": "Guadalajara Chivas",
-    "date": "2026-12-10",
-    "time": "20:00",
-    "home": true,
+    "date": "2026-12-13",
+    "time": "20:07",
+    "home": false,
     "score": "2 - 1",
-    "result": "W"
+    "result": "L"
   },
   "record": {
     "total": {
-      "games_played": 556,
+      "games_played": 557,
       "wins": 250,
       "draws": 156,
-      "losses": 150,
-      "goals_for": 802,
-      "goals_against": 628,
-      "goal_difference": 174,
-      "win_rate": 44.96
+      "losses": 151,
+      "goals_for": 803,
+      "goals_against": 630,
+      "goal_difference": 173,
+      "win_rate": 44.88
     },
     "home": {
       "games_played": 280,
@@ -30,22 +30,22 @@
       "win_rate": 52.86
     },
     "away": {
-      "games_played": 276,
+      "games_played": 277,
       "wins": 102,
       "draws": 89,
-      "losses": 85,
-      "goals_for": 362,
-      "goals_against": 348,
-      "goal_difference": 14,
-      "win_rate": 36.96
+      "losses": 86,
+      "goals_for": 363,
+      "goals_against": 350,
+      "goal_difference": 13,
+      "win_rate": 36.82
     }
   },
   "form": [
-    "W",
     "D",
     "L",
     "W",
-    "W"
+    "W",
+    "L"
   ],
   "match_history": [
     {
@@ -317,6 +317,12 @@
       "goals_for": 2,
       "goals_against": 1,
       "result": "W"
+    },
+    {
+      "date": "2026-12-13",
+      "goals_for": 1,
+      "goals_against": 2,
+      "result": "L"
     }
   ],
   "last_match_betting": {
@@ -324,13 +330,13 @@
     "prob_draw": NaN,
     "prob_away": NaN,
     "max_home": 2.25,
-    "max_draw": 3.4,
-    "max_away": 3.3,
-    "avg_home": 2.16,
-    "avg_draw": 3.13,
-    "avg_away": 3.21,
-    "bfe_home": 2.25,
-    "bfe_draw": 3.55,
+    "max_draw": 3.6,
+    "max_away": 3.4,
+    "avg_home": 2.09,
+    "avg_draw": 3.3,
+    "avg_away": 3.22,
+    "bfe_home": 2.14,
+    "bfe_draw": 3.8,
     "bfe_away": 3.6
   }
 }
